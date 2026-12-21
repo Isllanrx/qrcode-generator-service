@@ -2,6 +2,8 @@
 name = "gerador-qrcode"
 version = "1.0.0"
 description = "Gerador de QR Code moderno e profissional"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 authors = [
     {name = "Isllan Toso", email = "isllan@example.com"}
 ]
